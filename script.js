@@ -1,16 +1,16 @@
 // Zone data with start times, shrink times, and total times
 const zones = [
-    { id: 1, start: 300, shrink: 300, total: 690 },  // 5:00 - 5:00 = 10:00, total: 11:30
-    { id: 2, start: 200, shrink: 140, total: 1030 }, // 3:20 - 2:20 = 5:40, total: 17:10
-    { id: 3, start: 150, shrink: 90, total: 1270 },  // 2:30 - 1:30 = 4:00, total: 21:10
-    { id: 4, start: 120, shrink: 60, total: 1450 },   // 2:00 - 1:00 = 3:00, total: 24:10
-    { id: 5, start: 120, shrink: 40, total: 1610 },   // 2:00 - 0:40 = 2:40, total: 26:50
-    { id: 6, start: 90, shrink: 30, total: 1730 },    // 1:30 - 0:30 = 2:00, total: 28:50
-    { id: 7, start: 90, shrink: 30, total: 1850 },    // 1:30 - 0:30 = 2:00, total: 30:50
-    { id: 8, start: 60, shrink: 30, total: 1940 }     // 1:00 - 0:30 = 1:30, total: 32:20
+    { id: 1, start: 300, shrink: 300, total: 720 },  // 5:00 - 5:00 = 10:00, total: 12:00
+    { id: 2, start: 200, shrink: 140, total: 1060 }, // 3:20 - 2:20 = 5:40, total: 17:40
+    { id: 3, start: 150, shrink: 90, total: 1300 },  // 2:30 - 1:30 = 4:00, total: 21:40
+    { id: 4, start: 120, shrink: 60, total: 1480 },   // 2:00 - 1:00 = 3:00, total: 24:40
+    { id: 5, start: 120, shrink: 40, total: 1640 },   // 2:00 - 0:40 = 2:40, total: 27:20
+    { id: 6, start: 90, shrink: 30, total: 1760 },    // 1:30 - 0:30 = 2:00, total: 29:20
+    { id: 7, start: 90, shrink: 30, total: 1880 },    // 1:30 - 0:30 = 2:00, total: 31:20
+    { id: 8, start: 60, shrink: 30, total: 1970 }     // 1:00 - 0:30 = 1:30, total: 32:50
 ];
 
-const FLIGHT_TIME = 90; // 1:30 in seconds
+const FLIGHT_TIME = 120; // 2:00 in seconds
 
 let isRunning = false;
 let startTime = null;
