@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PUBG Zone Guide - دليل منطقة اللعب</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎮 دليل منطقة اللعب PUBG</h1>
+            <p class="subtitle">مراحل الزون من 1 إلى 8 مع المؤقتات</p>
+        </header>
+
+        <div class="start-section">
+            <button id="startBtn" class="start-btn">ابدأ من إقلاع الطائرة</button>
+            <button id="resetBtn" class="reset-btn">إعادة تعيين</button>
+        </div>
+
+        <div class="flight-info">
+            <div class="info-box">
+                <span class="label">وقت الإقلاع:</span>
+                <span id="flightTime" class="time-display">01:30</span>
+            </div>
+        </div>
+
+        <div class="zones-container">
+            <!-- Zone 1 -->
+            <div class="zone-card" id="zone1">
+                <div class="zone-header">
+                    <h3>المنطقة الأولى</h3>
+                    <div class="zone-controls">
+                        <div class="speed-control" data-zone="1">
+                            <button class="speed-btn speed-down" data-action="down" title="إبطاء">-</button>
+                            <button class="speed-btn speed-reset" data-action="reset" title="عادي">1x</button>
+                            <button class="speed-btn speed-up" data-action="up" title="تسريع">+</button>
+                        </div>
+                        <span class="zone-number">1</span>
+                    </div>
+                </div>
+                <div class="zone-timers">
+                    <div class="timer-row">
+                        <span class="label">⏱️ وقت البداية:</span>
+                        <span class="time-display" id="zone1-start">05:00</span>
+                    </div>
+                    <div class="timer-row">
+                        <span class="label">🔄 وقت الانكماش:</span>
+                        <span class="time-display" id="zone1-shrink">05:00</span>
+                    </div>
+                    <div class="timer-row">
+                        <span class="label">⏳ الوقت المتبقي:</span>
+                        <span class="time-display countdown" id="zone1-countdown">--:--</span>
+                    </div>
+                </div>
+                <div class="zone-total">
+                    <span class="label">مجموع الوقت:</span>
+                    <span class="total-time">11:30</span>
+                </div>
+                <button class="zone-skip-btn" data-zone="1">تخطي</button>
+            </div>
+
+            <!-- Zone 2 -->
+            <div class="zone-card" id="zone2">
+                <div class="zone-header">
+                    <h3>المنطقة الثانية</h3>
+                    <div class="zone-controls">
+                        <div class="speed-control" data-zone="2">
+                            <button class="speed-btn speed-down" data-action="down" title="إبطاء">-</button>
+                            <button class="speed-btn speed-reset" data-action="reset" title="عادي">1x</button>
+                            <button class="speed-btn speed-up" data-action="up" title="تسريع">+</button>
+                        </div>
+                        <span class="zone-number">2</span>
+                    </div>
+                </div>
+                <div class="zone-timers">
+                    <div class="timer-row">
+                        <span class="label">⏱️ وقت البداية:</span>
+                        <span class="time-display" id="zone2-start">03:20</span>
+                    </div>
+                    <div class="timer-row">
+                        <span class="label">🔄 وقت الانكماش:</span>
+                        <span class="time-display" id="zone2-shrink">02:20</span>
+                    </div>
+                    <div class="timer-row">
+                        <span class="label">⏳ الوقت المتبقي:</span>
+                        <span class="time-display countdown" id="zone2-countdown">--:--</span>
+                    </div>
+                </div>
+                <div class="zone-total">
+                    <span class="label">مجموع الوقت:</span>
+                    <span class="total-time">17:10</span>
+                </div>
+                <button class="zone-skip-btn" data-zone="2">تخطي</button>
+            </div>
+
+            <!-- Zone 3 -->
+            <div class="zone-card" id="zone3">
+                <div class="zone-header">
+                    <h3>المنطقة الثالثة</h3>
+                    <div class="zone-controls">
+                        <div class="speed-control" data-zone="3">
+                            <button class="speed-btn speed-down" data-action="down" title="إبطاء">-</button>
+                            <button class="speed-btn speed-reset" data-action="reset" title="عادي">1x</button>
+                            <button class="speed-btn speed-up" data-action="up" title="تسريع">+</button>
+                        </div>
+                        <span class="zone-number">3</span>
+                    </div>
+                </div>
+                <div class="zone-timers">
+                    <div class="timer-row">
+                        <span class="label">⏱️ وقت البداية:</span>
+                        <span class="time-display" id="zone3-start">02:30</span>
+                    </div>
+                    <div class="timer-row">
+                        <span class="label">🔄 وقت الانكماش:</span>
+                        <span class="time-display" id="zone3-shrink">01:30</span>
+                    </div>
+                    <div class="timer-row">
+                        <span class="label">⏳ الوقت المتبقي:</span>
+                        <span class="time-display countdown" id="zone3-countdown">--:--</span>
+                    </div>
+                </div>
+                <div class="zone-total">
+                    <span class="label">مجموع الوقت:</span>
+                    <span class="total-time">21:10</span>
+                </div>
+                <button class="zone-skip-btn" data-zone="3">تخطي</button>
+            </div>
+
+            <!-- Zone 4 -->
+            <div class="zone-card" id="zone4">
+                <div class="zone-header">
+                    <h3>المنطقة الرابعة</h3>
+                    <div class="zone-controls">
+                        <div class="speed-control" data-zone="4">
+                            <button class="speed-btn speed-down" data-action="down" title="إبطاء">-</button>
+                            <button class="speed-btn speed-reset" data-action="reset" title="عادي">1x</button>
+                            <button class="speed-btn speed-up" data-action="up" title="تسريع">+</button>
+                        </div>
+                        <span class="zone-number">4</span>
+                    </div>
+                </div>
+                <div class="zone-timers">
+                    <div class="timer-row">
+                        <span class="label">⏱️ وقت البداية:</span>
+                        <span class="time-display" id="zone4-start">02:00</span>
+                    </div>
+                    <div class="timer-row">
+                        <span class="label">🔄 وقت الانكماش:</span>
+                        <span class="time-display" id="zone4-shrink">01:00</span>
+                    </div>
+                    <div class="timer-row">
+                        <span class="label">⏳ الوقت المتبقي:</span>
+                        <span class="time-display countdown" id="zone4-countdown">--:--</span>
+                    </div>
+                </div>
+                <div class="zone-total">
+                    <span class="label">مجموع الوقت:</span>
+                    <span class="total-time">24:10</span>
+                </div>
+                <button class="zone-skip-btn" data-zone="4">تخطي</button>
+            </div>
+
+            <!-- Zone 5 -->
+            <div class="zone-card" id="zone5">
+                <div class="zone-header">
+                    <h3>المنطقة الخامسة</h3>
+                    <div class="zone-controls">
+                        <div class="speed-control" data-zone="5">
+                            <button class="speed-btn speed-down" data-action="down" title="إبطاء">-</button>
+                            <button class="speed-btn speed-reset" data-action="reset" title="عادي">1x</button>
+                            <button class="speed-btn speed-up" data-action="up" title="تسريع">+</button>
+                        </div>
+                        <span class="zone-number">5</span>
+                    </div>
+                </div>
+                <div class="zone-timers">
+                    <div class="timer-row">
+                        <span class="label">⏱️ وقت البداية:</span>
+                        <span class="time-display" id="zone5-start">02:00</span>
+                    </div>
+                    <div class="timer-row">
+                        <span class="label">🔄 وقت الانكماش:</span>
+                        <span class="time-display" id="zone5-shrink">00:40</span>
+                    </div>
+                    <div class="timer-row">
+                        <span class="label">⏳ الوقت المتبقي:</span>
+                        <span class="time-display countdown" id="zone5-countdown">--:--</span>
+                    </div>
+                </div>
+                <div class="zone-total">
+                    <span class="label">مجموع الوقت:</span>
+                    <span class="total-time">26:50</span>
+                </div>
+                <button class="zone-skip-btn" data-zone="5">تخطي</button>
+            </div>
+
+            <!-- Zone 6 -->
+            <div class="zone-card" id="zone6">
+                <div class="zone-header">
+                    <h3>المنطقة السادسة</h3>
+                    <div class="zone-controls">
+                        <div class="speed-control" data-zone="6">
+                            <button class="speed-btn speed-down" data-action="down" title="إبطاء">-</button>
+                            <button class="speed-btn speed-reset" data-action="reset" title="عادي">1x</button>
+                            <button class="speed-btn speed-up" data-action="up" title="تسريع">+</button>
+                        </div>
+                        <span class="zone-number">6</span>
+                    </div>
+                </div>
+                <div class="zone-timers">
+                    <div class="timer-row">
+                        <span class="label">⏱️ وقت البداية:</span>
+                        <span class="time-display" id="zone6-start">01:30</span>
+                    </div>
+                    <div class="timer-row">
+                        <span class="label">🔄 وقت الانكماش:</span>
+                        <span class="time-display" id="zone6-shrink">00:30</span>
+                    </div>
+                    <div class="timer-row">
+                        <span class="label">⏳ الوقت المتبقي:</span>
+                        <span class="time-display countdown" id="zone6-countdown">--:--</span>
+                    </div>
+                </div>
+                <div class="zone-total">
+                    <span class="label">مجموع الوقت:</span>
+                    <span class="total-time">28:50</span>
+                </div>
+                <button class="zone-skip-btn" data-zone="6">تخطي</button>
+            </div>
+
+            <!-- Zone 7 -->
+            <div class="zone-card" id="zone7">
+                <div class="zone-header">
+                    <h3>المنطقة السابعة</h3>
+                    <div class="zone-controls">
+                        <div class="speed-control" data-zone="7">
+                            <button class="speed-btn speed-down" data-action="down" title="إبطاء">-</button>
+                            <button class="speed-btn speed-reset" data-action="reset" title="عادي">1x</button>
+                            <button class="speed-btn speed-up" data-action="up" title="تسريع">+</button>
+                        </div>
+                        <span class="zone-number">7</span>
+                    </div>
+                </div>
+                <div class="zone-timers">
+                    <div class="timer-row">
+                        <span class="label">⏱️ وقت البداية:</span>
+                        <span class="time-display" id="zone7-start">01:30</span>
+                    </div>
+                    <div class="timer-row">
+                        <span class="label">🔄 وقت الانكماش:</span>
+                        <span class="time-display" id="zone7-shrink">00:30</span>
+                    </div>
+                    <div class="timer-row">
+                        <span class="label">⏳ الوقت المتبقي:</span>
+                        <span class="time-display countdown" id="zone7-countdown">--:--</span>
+                    </div>
+                </div>
+                <div class="zone-total">
+                    <span class="label">مجموع الوقت:</span>
+                    <span class="total-time">30:50</span>
+                </div>
+                <button class="zone-skip-btn" data-zone="7">تخطي</button>
+            </div>
+
+            <!-- Zone 8 -->
+            <div class="zone-card" id="zone8">
+                <div class="zone-header">
+                    <h3>المنطقة الثامنة</h3>
+                    <div class="zone-controls">
+                        <div class="speed-control" data-zone="8">
+                            <button class="speed-btn speed-down" data-action="down" title="إبطاء">-</button>
+                            <button class="speed-btn speed-reset" data-action="reset" title="عادي">1x</button>
+                            <button class="speed-btn speed-up" data-action="up" title="تسريع">+</button>
+                        </div>
+                        <span class="zone-number">8</span>
+                    </div>
+                </div>
+                <div class="zone-timers">
+                    <div class="timer-row">
+                        <span class="label">⏱️ وقت البداية:</span>
+                        <span class="time-display" id="zone8-start">01:00</span>
+                    </div>
+                    <div class="timer-row">
+                        <span class="label">🔄 وقت الانكماش:</span>
+                        <span class="time-display" id="zone8-shrink">00:30</span>
+                    </div>
+                    <div class="timer-row">
+                        <span class="label">⏳ الوقت المتبقي:</span>
+                        <span class="time-display countdown" id="zone8-countdown">--:--</span>
+                    </div>
+                </div>
+                <div class="zone-total">
+                    <span class="label">مجموع الوقت:</span>
+                    <span class="total-time">32:20</span>
+                </div>
+                <button class="zone-skip-btn" data-zone="8">تخطي</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
