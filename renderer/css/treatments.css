@@ -1,0 +1,135 @@
+/* === Treatments Page === */
+.treatment-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  transition: var(--transition-normal);
+  margin-bottom: 12px;
+}
+
+.treatment-card:hover {
+  border-color: var(--border-light);
+}
+
+.treatment-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.treatment-patient {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.treatment-patient .avatar-sm {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: white;
+}
+
+.treatment-patient h4 {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.treatment-patient span {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.treatment-type-badge {
+  padding: 6px 14px;
+  border-radius: var(--radius-full);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+/* Progress Bar */
+.treatment-progress {
+  margin: 16px 0;
+}
+
+.progress-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.progress-header span {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.progress-header strong {
+  font-size: 0.8rem;
+  color: var(--primary-400);
+}
+
+.progress-bar {
+  height: 8px;
+  background: var(--bg-primary);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: var(--radius-full);
+  background: var(--gradient-primary);
+  transition: width 1s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+}
+
+.progress-fill::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+  animation: shimmer 2s infinite;
+}
+
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+.treatment-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-color);
+}
+
+.treatment-meta {
+  display: flex;
+  gap: 20px;
+}
+
+.treatment-meta .meta-item {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.treatment-meta .meta-item svg {
+  width: 16px;
+  height: 16px;
+}
+
+.treatment-meta .meta-item strong {
+  color: var(--text-secondary);
+}

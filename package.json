@@ -1,0 +1,12 @@
+{
+  "name": "dentalic",
+  "version": "1.0.0",
+  "description": "Dentalic - نظام إدارة عيادات الأسنان",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^30.0.0"
+  }
+}

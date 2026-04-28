@@ -1,0 +1,66 @@
+/* === Finance Page === */
+.finance-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.finance-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  position: relative;
+  overflow: hidden;
+}
+
+.finance-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  opacity: 0.05;
+  transform: translate(30%, -30%);
+}
+
+.finance-card.revenue::before { background: var(--success-500); }
+.finance-card.expenses::before { background: var(--danger-500); }
+.finance-card.net::before { background: var(--primary-500); }
+
+.finance-card .fc-label {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.finance-card .fc-value {
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.finance-card.revenue .fc-value { color: var(--success-400); }
+.finance-card.expenses .fc-value { color: var(--danger-400); }
+.finance-card.net .fc-value { color: var(--primary-400); }
+
+.finance-card .fc-sub {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* Invoice Row */
+.invoice-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.invoice-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
